@@ -37,11 +37,6 @@ backup.add_argument(
   type=str,
   required=True
 )
-#backup.add_argument(
-#  "--compression",
-#  type=str,
-#  required=False
-#)
 convert=subparsers.add_parser(
   "convert"
 )
