@@ -1,4 +1,21 @@
-__pycache__/ 
-*.pyc 
-logs/ 
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs
+logs/
 *.log
+
+# Generated test files
+folder_files/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# cash folder report
+folder_report/
+file_report.json
