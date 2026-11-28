@@ -1,14 +1,14 @@
 import json
 from pathlib import Path 
 from config.logging_config import Logger
-from file_storage.storage_json import load,path_file_report
+from file_storage.storage_json import load,PATH_FILE_REPORT
 class Report:
   def __init__(self,file_json):
     self.file=Path(file_json)
     self.logger=Logger()
     self.load_json=load
   def run_report(self):
-    if path_file_report.exists():
+    if PATH_FILE_REPORT.exists():
       self.logger.report.info("start report")
       print("="*5,"WELCOM TO REPORT WORKING","="*5)
       list_working=self.load_json()
